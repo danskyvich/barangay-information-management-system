@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.AddRecordController">
+   <children>
+      <ScrollPane prefHeight="1053.0" prefWidth="1717.0">
+         <content>
+            <AnchorPane prefHeight="1053.0" prefWidth="1717.0">
+               <children>
+                  <Text layoutX="26.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Resident Form">
+                     <font>
+                        <Font name="Arial Bold" size="24.0" />
+                     </font>
+                  </Text>
+                  <Line endX="1549.0" layoutX="44.0" layoutY="63.0" startX="-17.0" />
+                  <Text layoutX="57.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Register a resident.">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Button fx:id="btnRegisterResident" layoutX="57.0" layoutY="126.0" mnemonicParsing="false" onAction="#registerResident" prefHeight="32.0" prefWidth="601.0" text="Register Personal Information" />
+                  <Pane layoutX="728.0" layoutY="81.0" prefHeight="80.0" prefWidth="854.0" style="-fx-background-color: #ededed;">
+                     <children>
+                        <Text layoutX="77.0" layoutY="36.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Note:" wrappingWidth="340.64892578125">
+                           <font>
+                              <Font name="Arial Italic" size="15.0" />
+                           </font>
+                        </Text>
+                        <Text layoutX="77.0" layoutY="61.0" lineSpacing="2.0" strokeType="OUTSIDE" strokeWidth="0.0" text="These actions are for registering data only. For updating records, please proceed to the masterlist." wrappingWidth="749.64892578125">
+                           <font>
+                              <Font name="Arial" size="15.0" />
+                           </font>
+                        </Text>
+                        <ImageView fitHeight="48.0" fitWidth="51.0" layoutX="14.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../images/knowledge.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </Pane>
+                  <Button fx:id="btnMedical" layoutX="57.0" layoutY="228.0" mnemonicParsing="false" onAction="#medical" prefHeight="32.0" prefWidth="602.0" text="Register Medical Information" />
+                  <Text layoutX="57.0" layoutY="214.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Register the resident's medical data .">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+               </children>
+            </AnchorPane>
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>

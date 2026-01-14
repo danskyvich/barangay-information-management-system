@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="745.0" prefWidth="1114.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.RegisterResidentController">
+   <children>
+      <AnchorPane layoutX="6.0" prefHeight="751.0" prefWidth="1116.0">
+         <children>
+            <Pane layoutX="-6.0" prefHeight="62.0" prefWidth="1124.0" style="-fx-background-color: #0073de;">
+               <children>
+                  <Text fill="WHITE" layoutX="62.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Resident Application Form">
+                     <font>
+                        <Font name="Arial Bold" size="29.0" />
+                     </font>
+                  </Text>
+               </children>
+            </Pane>
+            <Text layoutX="64.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Personal Information" wrappingWidth="727.9366455078125">
+               <font>
+                  <Font name="Arial Bold" size="20.0" />
+               </font>
+            </Text>
+            <Line endX="858.1998291015625" endY="-1.52587890625E-5" layoutX="193.0" layoutY="127.0" startX="-128.19998168945312" startY="-1.52587890625E-5" />
+            <VBox layoutX="65.0" layoutY="150.0" prefHeight="196.0" prefWidth="139.0" spacing="25.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="First Name:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Middle Name:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Last Name:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Birth Date:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Civil Status:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+               </children>
+            </VBox>
+            <TextField fx:id="tfMidName" layoutX="174.0" layoutY="186.0" prefHeight="26.0" prefWidth="240.0" promptText="Enter..." />
+            <CheckBox fx:id="checkbNoMidName" layoutX="442.0" layoutY="190.0" mnemonicParsing="false" onAction="#midName" prefHeight="18.0" prefWidth="57.0" text="None">
+               <font>
+                  <Font size="13.0" />
+               </font></CheckBox>
+            <TextField fx:id="tfLastName" layoutX="175.0" layoutY="229.0" prefHeight="26.0" prefWidth="175.0" promptText="Enter..." />
+            <DatePicker fx:id="datePicker" layoutX="176.0" layoutY="271.0" onAction="#calculateAge" prefHeight="26.0" prefWidth="153.0" promptText="Choose a date here..." />
+            <TextField fx:id="tfFirstName" layoutX="174.0" layoutY="146.0" prefHeight="26.0" prefWidth="240.0" promptText="Enter..." />
+            <Text layoutX="357.0" layoutY="289.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Age:">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <TextField fx:id="tfAge" editable="false" layoutX="427.0" layoutY="273.0" prefHeight="26.0" prefWidth="74.0" promptText="..." />
+            <ComboBox fx:id="cbCivilStatus" layoutX="177.0" layoutY="312.0" prefHeight="26.0" prefWidth="153.0" promptText="Select..." />
+            <Text layoutX="557.0" layoutY="163.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" Currently employed?">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <RadioButton fx:id="rbYesEmployed" layoutX="563.0" layoutY="174.0" mnemonicParsing="false" onAction="#employed" prefHeight="30.0" prefWidth="89.0" text="Yes">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="rbNoEmployed" layoutX="679.0" layoutY="174.0" mnemonicParsing="false" onAction="#employed" prefHeight="30.0" prefWidth="89.0" text="No">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <Text layoutX="564.0" layoutY="228.0" strokeType="OUTSIDE" strokeWidth="0.0" text="If yes, please enter the current job. Be as specific as possible.">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <TextField fx:id="tfJob" layoutX="564.0" layoutY="241.0" onAction="#employed" prefHeight="26.0" prefWidth="419.0" promptText="Enter..." />
+            <Text layoutX="565.0" layoutY="303.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Currently a student?">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <RadioButton fx:id="rbYesStudent" layoutX="565.0" layoutY="314.0" mnemonicParsing="false" onAction="#student" text="Yes, I am currently a student">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="rbNoStudent" layoutX="792.0" layoutY="314.0" mnemonicParsing="false" onAction="#student" text="No">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <Text layoutX="564.0" layoutY="363.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Highest Educational Attainment">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <ComboBox fx:id="cbEducationalAttainment" layoutX="565.0" layoutY="375.0" prefHeight="26.0" prefWidth="418.0" promptText="Select..." />
+            <Line endX="-157.99993896484375" endY="123.20001220703125" layoutX="678.0" layoutY="524.0" startX="-157.99993896484375" startY="-382.4000244140625" stroke="#c9c9c9" />
+            <Text layoutX="65.0" layoutY="389.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sex">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <RadioButton fx:id="rbMale" layoutX="66.0" layoutY="399.0" mnemonicParsing="false" onAction="#sex" text="Male">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="rbFemale" layoutX="160.0" layoutY="401.0" mnemonicParsing="false" onAction="#sex" text="Female">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <Text layoutX="65.0" layoutY="442.0" strokeType="OUTSIDE" strokeWidth="0.0" text="A member of the LGBTQ+ community?">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <RadioButton fx:id="rbYesVoter" layoutX="326.0" layoutY="401.0" mnemonicParsing="false" onAction="#voters" text="Yes">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="rbNoVoter" layoutX="410.0" layoutY="401.0" mnemonicParsing="false" onAction="#voters" text="No">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <Text layoutX="325.0" layoutY="391.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Registered voter?">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <RadioButton fx:id="rbYesSenior" layoutX="66.0" layoutY="508.0" mnemonicParsing="false" onAction="#seniorCitizen" text="Yes">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="rbNoSenior" layoutX="161.0" layoutY="508.0" mnemonicParsing="false" onAction="#seniorCitizen" text="No">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <Text layoutX="565.0" layoutY="475.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Profile" wrappingWidth="75.0">
+               <font>
+                  <Font name="Arial Bold" size="20.0" />
+               </font>
+            </Text>
+            <Line endX="352.533203125" endY="2.238311767578125" layoutX="703.0" layoutY="481.0" startX="-138.0" startY="2.238311767578125" />
+            <Text layoutX="749.0" layoutY="520.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Enter your photo here." wrappingWidth="254.99999999999977">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <Button fx:id="btnUpload" layoutX="749.0" layoutY="537.0" mnemonicParsing="false" onAction="#uploadImage" prefHeight="26.0" prefWidth="224.0" text="Add Photo" />
+            <Button fx:id="btnClear" layoutX="749.0" layoutY="577.0" mnemonicParsing="false" onAction="#clearImage" prefHeight="26.0" prefWidth="224.0" text="Clear" />
+            <Pane layoutX="-6.0" layoutY="674.0" prefHeight="78.0" prefWidth="1124.0" style="-fx-background-color: #e3e3e3;">
+               <children>
+                  <Button fx:id="btnSaveForm" layoutX="659.0" layoutY="14.0" mnemonicParsing="false" onAction="#saveForm" prefHeight="51.0" prefWidth="293.0" text="Register" />
+                  <Button fx:id="btnBack" layoutX="146.0" layoutY="12.0" mnemonicParsing="false" onAction="#goBack" prefHeight="51.0" prefWidth="293.0" text="Return" />
+               </children>
+            </Pane>
+            <RadioButton fx:id="rbYesLGBTQ" layoutX="66.0" layoutY="455.0" mnemonicParsing="false" onAction="#lgbtq" text="Yes">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="rbNoLGBTQ" layoutX="160.0" layoutY="455.0" mnemonicParsing="false" onAction="#lgbtq" text="No">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </RadioButton>
+            <Text layoutX="65.0" layoutY="498.0" strokeType="OUTSIDE" strokeWidth="0.0" text="A Senior Citizen?">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <CheckBox fx:id="checkbSoloParent" layoutX="329.0" layoutY="509.0" mnemonicParsing="false" onAction="#solo" text="Solo Parent">
+               <font>
+                  <Font size="13.0" />
+               </font></CheckBox>
+            <Text layoutX="65.0" layoutY="557.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Home Address">
+               <font>
+                  <Font name="Arial Bold" size="15.0" />
+               </font>
+            </Text>
+            <TextField fx:id="tfBlock" layoutX="65.0" layoutY="596.0" prefHeight="26.0" prefWidth="58.0" promptText="Block#" />
+            <Text layoutX="65.0" layoutY="583.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Block #     Lot #         Purok/Street">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <TextField fx:id="tfLot" layoutX="135.0" layoutY="596.0" prefHeight="26.0" prefWidth="58.0" promptText="Lot#" />
+            <ComboBox fx:id="cbPurok" layoutX="205.0" layoutY="596.0" prefHeight="26.0" prefWidth="135.0" promptText="Select..." />
+            <Text layoutX="360.0" layoutY="248.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Suffixes:">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Text>
+            <TextField fx:id="tfSuffix" layoutX="426.0" layoutY="229.0" prefHeight="26.0" prefWidth="74.0" promptText="Sr. Jr., etc." />
+            <ImageView fx:id="profPic" fitHeight="129.0" fitWidth="139.0" layoutX="568.0" layoutY="499.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

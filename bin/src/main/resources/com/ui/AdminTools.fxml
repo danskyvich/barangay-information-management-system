@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="943.0" prefWidth="1716.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.AdminTools">
+   <children>
+      <Label layoutX="51.0" layoutY="39.0" text="User Management">
+         <font>
+            <Font name="Arial Bold" size="25.0" />
+         </font>
+      </Label>
+      <Line endX="688.0" layoutX="152.0" layoutY="78.0" startX="-100.0" />
+      <TableView fx:id="tbleUsers" layoutX="51.0" layoutY="147.0" prefHeight="346.0" prefWidth="477.0">
+        <columns>
+          <TableColumn fx:id="colUsername" prefWidth="151.0" text="Username" />
+          <TableColumn fx:id="colRole" prefWidth="94.0" text="Role" />
+            <TableColumn fx:id="colRegDate" prefWidth="231.0" text="RegistrationDate" />
+        </columns>
+      </TableView>
+      <TextField fx:id="tfSearch" layoutX="52.0" layoutY="105.0" prefHeight="25.0" prefWidth="753.0" promptText="Enter..." />
+      <Label layoutX="879.0" layoutY="39.0" text="Location List">
+         <font>
+            <Font name="Arial Bold" size="25.0" />
+         </font>
+      </Label>
+      <Line endX="688.0" layoutX="980.0" layoutY="78.0" startX="-100.0" />
+      <TableView fx:id="tblePurok" layoutX="880.0" layoutY="147.0" prefHeight="346.0" prefWidth="558.0">
+         <columns>
+            <TableColumn fx:id="colPurok" prefWidth="557.0" text="Purok" />
+         </columns>
+      </TableView>
+      <TextField fx:id="tfSearchPurok" layoutX="880.0" layoutY="105.0" prefHeight="25.0" prefWidth="558.0" promptText="Enter..." />
+      <Button fx:id="btnAddPurok" layoutX="1467.0" layoutY="147.0" mnemonicParsing="false" onAction="#add" prefHeight="49.0" prefWidth="197.0" text="Add Location" />
+      <Button fx:id="btnDeletePurok" layoutX="1467.0" layoutY="220.0" mnemonicParsing="false" onAction="#delete" prefHeight="49.0" prefWidth="197.0" text="Delete Location" />
+      <Button fx:id="btnUpdate" layoutX="554.0" layoutY="308.0" mnemonicParsing="false" onAction="#update" prefHeight="25.0" prefWidth="249.0" text="Update Account" />
+      <TextField fx:id="tfUsername" layoutX="554.0" layoutY="208.0" prefHeight="25.0" prefWidth="249.0" promptText="Enter username..." />
+      <Text layoutX="554.0" layoutY="163.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Input account username and password to update." wrappingWidth="249.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <TextField fx:id="tfPassword" layoutX="554.0" layoutY="257.0" prefHeight="25.0" prefWidth="249.0" promptText="Enter password..." />
+   </children>
+</AnchorPane>

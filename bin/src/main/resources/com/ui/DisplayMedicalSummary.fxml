@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="803.0" prefWidth="1197.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.DisplayMedicalSummary">
+   <children>
+      <Label layoutX="464.0" layoutY="35.0" text="INDIVIDUAL TREATMENT RECORD">
+         <font>
+            <Font name="Arial Bold" size="16.0" />
+         </font>
+      </Label>
+      <VBox layoutX="52.0" layoutY="72.0" prefHeight="112.0" prefWidth="143.0" spacing="6.0">
+         <children>
+            <Label text="Name:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Blood Type:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Pwd:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Vaccinated:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Healthcare Provider:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="613.0" layoutY="72.0" prefHeight="122.0" prefWidth="165.0" spacing="6.0">
+         <children>
+            <Label text="Registration Date:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Height:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Weight:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Insurance ID:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label text="Modality Code:">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="204.0" layoutY="72.0" prefHeight="112.0" prefWidth="375.0" spacing="5.0">
+         <children>
+            <Label fx:id="lblName" prefHeight="16.0" prefWidth="383.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblBloodType" prefHeight="16.0" prefWidth="395.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblPwd" prefHeight="16.0" prefWidth="398.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblVaccinated" prefHeight="16.0" prefWidth="400.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblProv" prefHeight="16.0" prefWidth="425.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="740.0" layoutY="72.0" prefHeight="112.0" prefWidth="401.0" spacing="5.0">
+         <children>
+            <Label fx:id="lblReg" prefHeight="16.0" prefWidth="418.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblHeight" prefHeight="16.0" prefWidth="480.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblWeight" prefHeight="16.0" prefWidth="402.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblInsuranceID" prefHeight="16.0" prefWidth="407.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblModality" prefHeight="16.0" prefWidth="442.0" text="...">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <TextArea fx:id="taObj" layoutX="52.0" layoutY="351.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <TextArea fx:id="taSubj" layoutX="52.0" layoutY="219.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="52.0" layoutY="194.0" text="Subjective:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="52.0" layoutY="324.0" text="Objective:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="taAss" layoutX="619.0" layoutY="219.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="619.0" layoutY="194.0" text="Assessment">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="taPlan" layoutX="619.0" layoutY="351.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="619.0" layoutY="324.0" text="Treatment Plan:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="taVacc" layoutX="52.0" layoutY="479.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="52.0" layoutY="452.0" text="Vaccines taken:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="taMed" layoutX="619.0" layoutY="479.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="619.0" layoutY="452.0" text="Medications:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="taDis" layoutX="52.0" layoutY="612.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="52.0" layoutY="585.0" text="Disabilities:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="taNotes" layoutX="619.0" layoutY="612.0" prefHeight="82.0" prefWidth="529.0" wrapText="true" />
+      <Label layoutX="619.0" layoutY="585.0" text="Additional Notes:">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

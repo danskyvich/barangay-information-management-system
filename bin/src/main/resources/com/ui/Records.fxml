@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane stylesheets="@dashboard.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.Records">
+   <children>
+      <AnchorPane prefHeight="943.0" prefWidth="1716.0">
+         <children>
+            <Pane prefHeight="243.0" prefWidth="1716.0" style="-fx-background-color: #ebebeb;">
+               <children>
+                  <TextField fx:id="tfSearch" layoutX="30.0" layoutY="200.0" prefHeight="25.0" prefWidth="597.0" promptText="Press Enter to search..." />
+                  <Text layoutX="30.0" layoutY="184.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Find the record here by using the search bar below.">
+                     <font>
+                        <Font name="Arial" size="16.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="29.0" layoutY="57.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Masterlist">
+                     <font>
+                        <Font name="Arial Bold" size="32.0" />
+                     </font>
+                  </Text>
+                  <Line endX="1558.0" layoutX="130.0" layoutY="71.0" startX="-100.0" stroke="#b2b2b2" />
+                  <Button fx:id="btnDel" layoutX="821.0" layoutY="120.0" mnemonicParsing="false" onAction="#delete" prefHeight="25.0" prefWidth="597.0" text="Delete" />
+                  <Button fx:id="btnUp" layoutX="30.0" layoutY="120.0" mnemonicParsing="false" onAction="#update" prefHeight="25.0" prefWidth="597.0" text="Update" />
+                  <Text layoutX="821.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Delete the resident's entire record:">
+                     <font>
+                        <Font name="Arial" size="16.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="30.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Update a resident's personal and medical information here.">
+                     <font>
+                        <Font name="Arial" size="16.0" />
+                     </font>
+                  </Text>
+                  <Button fx:id="btnCheck" layoutX="1099.0" layoutY="200.0" mnemonicParsing="false" onAction="#check" prefHeight="25.0" prefWidth="319.0" text="View" />
+                  <Text layoutX="821.0" layoutY="183.0" strokeType="OUTSIDE" strokeWidth="0.0" text="View the resident's information here:">
+                     <font>
+                        <Font name="Arial" size="16.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="tfResidentID" layoutX="821.0" layoutY="200.0" prefHeight="25.0" prefWidth="244.0" promptText="Enter Resident ID.." />
+               </children>
+            </Pane>
+            <TableView fx:id="tbleAll" layoutX="32.0" layoutY="274.0" prefHeight="645.0" prefWidth="1659.0">
+              <columns>
+                <TableColumn fx:id="colID" prefWidth="75.0" text="Resident ID" />
+                <TableColumn fx:id="colName" prefWidth="173.0" text="Name" />
+                  <TableColumn fx:id="colSex" minWidth="0.0" prefWidth="68.0" text="Sex" />
+                  <TableColumn fx:id="colAge" prefWidth="65.0" text="Age" />
+                  <TableColumn fx:id="colBirth" prefWidth="90.0" text="Birthday" />
+                  <TableColumn fx:id="colAddress" prefWidth="160.0" text="Address" />
+                  <TableColumn fx:id="colStudent" minWidth="3.0" prefWidth="63.0" text="Student" />
+                  <TableColumn fx:id="colEduc" prefWidth="271.0" text="Highest Educational Attainment" />
+                  <TableColumn fx:id="colLGBTQ" prefWidth="154.0" text="LGBTQ+ Member" />
+                  <TableColumn fx:id="colEmployed" minWidth="5.0" prefWidth="155.0" text="Employed" />
+                  <TableColumn fx:id="colVoter" minWidth="0.0" prefWidth="95.0" text="Voter" />
+                  <TableColumn fx:id="colCivil" prefWidth="131.0" text="Civil Status" />
+                  <TableColumn fx:id="colSolo" prefWidth="158.0" text="Solo Parent" />
+              </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

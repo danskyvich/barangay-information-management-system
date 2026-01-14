@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="870.0" prefWidth="1099.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.MedicalController">
+   <children>
+      <ScrollPane hbarPolicy="NEVER" prefHeight="871.0" prefWidth="1099.0">
+         <content>
+            <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1336.0" prefWidth="1099.0">
+               <children>
+                  <Text layoutX="70.0" layoutY="1059.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Blood type:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <ComboBox fx:id="cbBloodType" layoutX="164.0" layoutY="1041.0" prefHeight="26.0" prefWidth="302.0" promptText="Select..." />
+                  <Text layoutX="68.0" layoutY="979.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Height in centimeters">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="tfHeightCm" layoutX="68.0" layoutY="991.0" prefHeight="25.0" prefWidth="159.0" promptText="Enter value here..." />
+                  <Text layoutX="305.0" layoutY="978.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Weight in kilograms">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="tfWeightKg" layoutX="306.0" layoutY="993.0" prefHeight="25.0" prefWidth="159.0" promptText="Enter value here..." />
+                  <Text layoutX="72.0" layoutY="205.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Subjective: Client symptoms and information">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="613.0" layoutY="408.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Plan of Treatment: Treatment options, recommendations, self-care plan" wrappingWidth="423.2">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="522.0" layoutY="979.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Have you taken any vaccines since birth?">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextArea fx:id="taVaccineList" layoutX="522.0" layoutY="1064.0" prefHeight="127.0" prefWidth="518.0" promptText="Enter..." wrapText="true" />
+                  <Pane prefHeight="64.0" prefWidth="1099.0" style="-fx-background-color: #0073de;">
+                     <children>
+                        <Text fill="WHITE" layoutX="67.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Medical Information" wrappingWidth="262.13671875">
+                           <font>
+                              <Font name="Arial Bold" size="27.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </Pane>
+                  <Text layoutX="522.0" layoutY="1048.0" strokeType="OUTSIDE" strokeWidth="0.0" text="If yes, list it down below." wrappingWidth="385.9999999999998">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Pane layoutY="1224.0" prefHeight="114.0" prefWidth="1099.0" style="-fx-background-color: #e3e3e3;">
+                     <children>
+                        <Button fx:id="btnBack" layoutX="145.0" layoutY="35.0" mnemonicParsing="false" onAction="#goBack" prefHeight="41.0" prefWidth="373.0" text="Back" />
+                        <Button fx:id="btnSave" layoutX="581.0" layoutY="35.0" mnemonicParsing="false" onAction="#saveForm" prefHeight="41.0" prefWidth="373.0" text="Save Details" />
+                     </children>
+                  </Pane>
+                  <TextArea fx:id="taObj" layoutX="612.0" layoutY="237.0" prefHeight="142.0" prefWidth="423.0" promptText="Enter..." wrapText="true" />
+                  <TextArea fx:id="taSubj" layoutX="73.0" layoutY="219.0" prefHeight="161.0" prefWidth="423.0" promptText="Enter..." wrapText="true" />
+                  <Text layoutX="613.0" layoutY="205.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Objective: Clinical observation derived from clinical interviews, palpation, visual exam, and posture assessment" wrappingWidth="423.2">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="67.0" layoutY="862.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name of health care provider">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="tfProv" layoutX="67.0" layoutY="882.0" prefHeight="26.0" prefWidth="965.0" promptText="Enter..." />
+                  <Text layoutX="71.0" layoutY="1096.0" strokeType="OUTSIDE" strokeWidth="0.0" text="A person with disability?">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <RadioButton fx:id="rbYesPWD" layoutX="71.0" layoutY="1108.0" mnemonicParsing="false" onAction="#pwd" text="Yes">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </RadioButton>
+                  <RadioButton fx:id="rbNoPWD" layoutX="166.0" layoutY="1108.0" mnemonicParsing="false" onAction="#pwd" text="No">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </RadioButton>
+                  <Text layoutX="68.0" layoutY="1154.0" strokeType="OUTSIDE" strokeWidth="0.0" text="If yes, please specify.">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="tfSpecify" layoutX="67.0" layoutY="1166.0" onAction="#pwd" prefHeight="26.0" prefWidth="401.0" promptText="Enter..." />
+                  <Text layoutX="73.0" layoutY="409.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Assessment: Treatment used and client response to treatment">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Label layoutX="73.0" layoutY="119.0" text="Patient Name:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="72.0" layoutY="158.0" text="Session Type:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="613.0" layoutY="119.0" text="Date:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="612.0" layoutY="158.0" text="Duration:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblName" layoutX="193.0" layoutY="119.0" text="...">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblDate" layoutX="694.0" layoutY="119.0" text="...">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="tfSessionType" layoutX="193.0" layoutY="154.0" prefHeight="25.0" prefWidth="302.0" promptText="Enter..." />
+                  <TextField fx:id="tfDuration" layoutX="696.0" layoutY="154.0" prefHeight="25.0" prefWidth="344.0" promptText="Enter..." />
+                  <TextArea fx:id="taPlan" layoutX="613.0" layoutY="441.0" prefHeight="161.0" prefWidth="423.0" promptText="Enter..." wrapText="true" />
+                  <TextArea fx:id="taAss" layoutX="70.0" layoutY="441.0" prefHeight="161.0" prefWidth="423.0" promptText="Enter..." wrapText="true" />
+                  <Text layoutX="616.0" layoutY="636.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Additional Notes:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextArea fx:id="taAdditionalNotes" layoutX="613.0" layoutY="651.0" prefHeight="174.0" prefWidth="423.0" promptText="Enter..." wrapText="true" />
+                  <Text layoutX="73.0" layoutY="636.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Current Medications:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextArea fx:id="taMedications" layoutX="70.0" layoutY="651.0" prefHeight="174.0" prefWidth="423.0" promptText="Enter..." wrapText="true" />
+                  <Text layoutX="67.0" layoutY="937.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Modality Code:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="581.0" layoutY="937.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Insurance ID:">
+                     <font>
+                        <Font name="Arial" size="15.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="tfModCode" layoutX="201.0" layoutY="919.0" prefHeight="25.0" prefWidth="329.0" promptText="Enter..." />
+                  <TextField fx:id="tfInsuranceID" layoutX="704.0" layoutY="919.0" prefHeight="25.0" prefWidth="329.0" promptText="Enter..." />
+                  <Label layoutX="75.0" layoutY="85.0" text="Note: Write none if you want to leave a text area empty.">
+                     <font>
+                        <Font name="Arial Italic" size="15.0" />
+                     </font>
+                  </Label>
+                  <RadioButton fx:id="rbYesVaccinated" layoutX="522.0" layoutY="996.0" mnemonicParsing="false" onAction="#vaccinated" text="Yes, I am vaccinated.">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </RadioButton>
+                  <RadioButton fx:id="rbNoVaccinated" layoutX="747.0" layoutY="998.0" mnemonicParsing="false" onAction="#vaccinated" text="No.">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </RadioButton>
+               </children>
+            </AnchorPane>
+         </content></ScrollPane>
+   </children>
+</AnchorPane>

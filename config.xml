@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\droidnautica\Downloads\Information System\bin\Barangay-Information-System.jar</jar>
+  <outfile>C:\Users\droidnautica\Downloads\Information System\System.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>true</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\droidnautica\Downloads\Information System\bin\malainenbago.ico</icon>
+  <singleInstance>
+    <mutexName>Main</mutexName>
+    <windowTitle>Main</windowTitle>
+  </singleInstance>
+  <classPath>
+    <mainClass>com.Application.Launcher</mainClass>
+  </classPath>
+  <jre>
+    <path>%JAVA_HOME%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion></minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>

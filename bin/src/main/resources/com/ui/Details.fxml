@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="943.0" prefWidth="1716.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.DetailsController">
+   <children>
+      <ScrollPane hbarPolicy="NEVER" prefHeight="943.0" prefWidth="1716.0" vbarPolicy="ALWAYS">
+         <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="2397.0" prefWidth="1717.0">
+               <children>
+                  <Pane prefHeight="2397.0" prefWidth="1716.0" style="-fx-background-color: #ffffff;">
+                     <children>
+                        <ImageView fitHeight="1153.0" fitWidth="1716.0" layoutY="-1.0" opacity="0.68" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../images/naic.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutY="598.0" prefHeight="1667.0" prefWidth="1716.0" style="-fx-background-color: #ffffff;">
+                           <children>
+                              <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="782.0" layoutY="-49.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/malainenbago.png" />
+                                 </image>
+                              </ImageView>
+                              <Text layoutX="765.0" layoutY="151.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Background">
+                                 <font>
+                                    <Font name="Arial Bold" size="31.0" />
+                                 </font>
+                              </Text>
+                              <Line endX="492.0" layoutX="850.0" layoutY="165.0" startX="-481.0" />
+                              <Text layoutX="784.0" layoutY="704.0" strokeType="OUTSIDE" strokeWidth="0.0">
+                                 <font>
+                                    <Font name="Arial Bold" size="31.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="802.0" layoutY="990.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Officials">
+                                 <font>
+                                    <Font name="Arial Bold" size="31.0" />
+                                 </font>
+                              </Text>
+                              <Line endX="492.0" layoutX="858.0" layoutY="1008.0" startX="-481.0" />
+                              <Text layoutX="420.0" layoutY="216.0" lineSpacing="6.0" strokeType="OUTSIDE" strokeWidth="0.0" text="          Malainen Bago was once part of the larger Malainen Luma, wherein the Elders of the barrio decided to divide it into two barrios, namely Malainen Bago and Malainen Luma. In its current state, Malainen Bago is comprised of five sitios. These sitios are named as follows: Sitio Gugo, Sitio Bangkal, Sitio Acacia, Sitio Bulihan, and Sitio Camachile.   " textAlignment="JUSTIFY" wrappingWidth="876.0068359375">
+                                 <font>
+                                    <Font name="Arial" size="18.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="420.0" layoutY="342.0" lineSpacing="6.0" strokeType="OUTSIDE" strokeWidth="0.0" text="          The name &quot;Malainen&quot; is a word-phrase that means &quot;the rice is about to be fully cooked&quot;. The etymology of the place was derived from the story during the Spanish Era about a Spanish soldier asking the native people the name of their place. The soldier asks &quot;Que es este sitio?&quot; to an indigenous person who was busy cooking rice. The person, who did not understand their question, proudly answered &quot;Malainen&quot;, and so the place was started to be called Barrio Malainen." textAlignment="JUSTIFY" wrappingWidth="876.0068359375">
+                                 <font>
+                                    <Font name="Arial" size="18.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="408.0" layoutY="517.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mission">
+                                 <font>
+                                    <Font name="Arial Bold Italic" size="24.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="426.0" layoutY="555.0" lineSpacing="6.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Maiangat ang pamantasan ng kabuhayan ng mga nagkakaisang pamayanan na may pagmamahal sa Dios at sa Kalikasan." textAlignment="JUSTIFY" wrappingWidth="876.0068359375">
+                                 <font>
+                                    <Font name="Arial Italic" size="18.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="408.0" layoutY="656.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vision">
+                                 <font>
+                                    <Font name="Arial Bold Italic" size="24.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="426.0" layoutY="868.0" lineSpacing="6.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Makipagserbisyo sa Bayan ng buong puso at tapat sa lahat ng pagkakataon, maging isang ehemplo ng matuwid na pamumuno bilang isang lingkod - barangay at maihatid ang serbisyo publiko ng walang sariling interes." textAlignment="JUSTIFY" wrappingWidth="876.0068359375">
+                                 <font>
+                                    <Font name="Arial Italic" size="18.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="408.0" layoutY="822.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Goals and Objectives">
+                                 <font>
+                                    <Font name="Arial Bold Italic" size="24.0" />
+                                 </font>
+                              </Text>
+                              <Text layoutX="426.0" layoutY="702.0" lineSpacing="6.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sentro ng makabago at progresibong pamayanan, tahimik at payapang nananahan ang mga mamamayan na displinado at may pagkakaisa sa pagsisikap at pagtutulungan ng mga namumuno na may mahusay at matuwid na paglilingkod." textAlignment="JUSTIFY" wrappingWidth="876.0068359375">
+                                 <font>
+                                    <Font name="Arial Italic" size="18.0" />
+                                 </font>
+                              </Text>
+                              <Button fx:id="btnUpdateRoster" layoutX="616.0" layoutY="1413.0" mnemonicParsing="false" onAction="#updateRoster" prefHeight="42.0" prefWidth="487.0" text="Update Roster" />
+                              <TableView fx:id="tbleBarangay" layoutX="377.0" layoutY="1040.0" prefHeight="343.0" prefWidth="974.0">
+                                <columns>
+                                  <TableColumn fx:id="colNames" prefWidth="484.0" text="Official" />
+                                  <TableColumn fx:id="colPositions" prefWidth="489.0" text="Position" />
+                                </columns>
+                              </TableView>
+                           </children>
+                        </Pane>
+                     </children>
+                  </Pane>
+               </children>
+            </AnchorPane>
+         </content></ScrollPane>
+   </children>
+</AnchorPane>

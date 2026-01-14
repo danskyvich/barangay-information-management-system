@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="dashboard" prefHeight="200.0" prefWidth="200.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.MainPane">
+   <children>
+      <AnchorPane layoutY="8.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="941.0" prefWidth="1703.0">
+         <children>
+            <ImageView fx:id="dynamicIcon" fitHeight="86.0" fitWidth="84.0" layoutX="29.0" layoutY="29.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/sun.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="welcomeDashboard" layoutX="121.0" layoutY="42.0" text="Greetings," textAlignment="RIGHT">
+               <font>
+                  <Font name="Arial" size="19.0" />
+               </font>
+            </Label>
+            <Text layoutX="121.0" layoutY="103.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Malainen Bago">
+               <font>
+                  <Font name="Arial Bold" size="43.0" />
+               </font>
+            </Text>
+            <HBox layoutX="41.0" layoutY="134.0" prefHeight="100.0" prefWidth="1620.0" spacing="30.0">
+               <children>
+                  <Pane prefHeight="100.0" prefWidth="300.0" style="-fx-background-color: #999999;">
+                     <children>
+                        <Text fill="WHITE" layoutX="14.0" layoutY="30.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Population:">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblPopulation" layoutX="14.0" layoutY="37.0" text="x.xxx" textFill="WHITE">
+                           <font>
+                              <Font size="33.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="100.0" prefWidth="300.0" style="-fx-background-color: #999999;">
+                     <children>
+                        <Text fill="WHITE" layoutX="14.0" layoutY="30.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Voter:">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblVoters" layoutX="14.0" layoutY="37.0" text="x.xxx" textFill="WHITE">
+                           <font>
+                              <Font size="33.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="100.0" prefWidth="300.0" style="-fx-background-color: #999999;">
+                     <children>
+                        <Text fill="WHITE" layoutX="14.0" layoutY="30.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LGBTQ+ Community Member:">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblLGBTQPercent" layoutX="167.0" layoutY="51.0" text="x.xx%" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Italic" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblLGBTQ" layoutX="14.0" layoutY="43.0" text="x.xxx" textFill="WHITE">
+                           <font>
+                              <Font name="Arial" size="33.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="100.0" prefWidth="300.0" style="-fx-background-color: #999999;">
+                     <children>
+                        <Text fill="WHITE" layoutX="14.0" layoutY="30.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Employment:">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblEmployedPercent" layoutX="170.0" layoutY="49.0" text="x.xx%" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Italic" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblEmployed" layoutX="14.0" layoutY="41.0" text="x.xxx" textFill="WHITE">
+                           <font>
+                              <Font name="Arial" size="33.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="100.0" prefWidth="300.0" style="-fx-background-color: #999999;">
+                     <children>
+                        <Text fill="WHITE" layoutX="14.0" layoutY="28.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Student Population" wrappingWidth="222.005859375">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblStudentPercent" layoutX="174.0" layoutY="46.0" text="x.xx%" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Italic" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblStudent" layoutX="21.0" layoutY="38.0" text="x.xxx" textFill="WHITE">
+                           <font>
+                              <Font name="Arial" size="33.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </HBox>
+            <Line endX="1525.0" layoutX="139.0" layoutY="121.0" startX="-100.0" />
+            <Pane layoutX="701.0" layoutY="264.0" prefHeight="168.0" prefWidth="300.0" style="-fx-background-color: #e3e3e3;">
+               <children>
+                  <Label layoutX="93.0" layoutY="22.0" text="Vaccinated">
+                     <font>
+                        <Font name="Arial Bold" size="22.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblVaccinated" alignment="CENTER" contentDisplay="CENTER" layoutX="-1.0" layoutY="59.0" prefHeight="50.0" prefWidth="300.0" text="x.xxx" textAlignment="CENTER">
+                     <font>
+                        <Font name="Arial" size="33.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblVaccinatedPercent" alignment="CENTER" contentDisplay="CENTER" layoutX="1.0" layoutY="103.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="300.0" text="x.xx%" textAlignment="CENTER">
+                     <font>
+                        <Font name="Arial" size="28.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+            <Pane layoutX="1359.0" layoutY="264.0" prefHeight="354.0" prefWidth="302.0" style="-fx-background-color: #e3e3e3;">
+               <children>
+                  <VBox layoutX="14.0" layoutY="49.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="294.0" prefWidth="178.0" spacing="6.0">
+                     <children>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" prefWidth="199.0" text="Preschool:">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" prefWidth="200.0" text="Elemnetary Level">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" prefWidth="200.0" text="Elementary Graduate">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="High School Level">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="High School Graduate">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="College Undergraduate">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="College Graduate">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="Postgraduate">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="Vocational">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="Homeschooled">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" text="Didnt attend education">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <VBox layoutX="209.0" layoutY="48.0" prefHeight="297.0" prefWidth="86.0" spacing="4.0">
+                     <children>
+                        <Label fx:id="lblPreschool" prefHeight="22.0" prefWidth="75.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblElemLevel" prefHeight="22.0" prefWidth="118.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblElemGraduate" prefHeight="22.0" prefWidth="149.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblHSLevel" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblHSGraduate" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblUndergraduate" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblGraduate" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblPostgraduate" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblVocational" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblHomeschooled" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblAttend" prefHeight="22.0" prefWidth="89.0" text="x.xxx">
+                           <font>
+                              <Font name="Arial" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <Label layoutX="14.0" layoutY="14.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="20.0" prefWidth="199.0" text="Educational Attainment">
+                     <font>
+                        <Font name="Arial Bold" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+            <Pane layoutX="41.0" layoutY="263.0" prefHeight="168.0" prefWidth="300.0" style="-fx-background-color: #e3e3e3;">
+               <children>
+                  <Text fill="#3c61e4" layoutX="117.0" layoutY="39.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Male">
+                     <font>
+                        <Font name="Arial" size="22.0" />
+                     </font>
+                  </Text>
+                  <Label fx:id="lblMale" alignment="CENTER" contentDisplay="CENTER" layoutX="64.0" layoutY="58.0" prefHeight="50.0" prefWidth="153.0" text="x.xxx" textAlignment="CENTER" textFill="#3c61e4">
+                     <font>
+                        <Font size="33.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblMalePercent" alignment="CENTER" contentDisplay="CENTER" layoutX="73.0" layoutY="105.0" prefHeight="40.0" prefWidth="136.0" text="x.xx%" textAlignment="CENTER" textFill="#3c61e4">
+                     <font>
+                        <Font size="28.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+            <Pane layoutX="41.0" layoutY="465.0" prefHeight="439.0" prefWidth="632.0" style="-fx-background-color: #e3e3e3;">
+               <children>
+                  <Label layoutX="18.0" layoutY="15.0" text="Population by Location">
+                     <font>
+                        <Font name="Arial Bold" size="17.0" />
+                     </font>
+                  </Label>
+                  <TableView fx:id="tblePurok" layoutX="26.0" layoutY="96.0" prefHeight="322.0" prefWidth="582.0">
+                     <columns>
+                        <TableColumn fx:id="colPurok" prefWidth="358.0" text="Location" />
+                        <TableColumn fx:id="colPop" prefWidth="223.0" text="Population" />
+                     </columns>
+                  </TableView>
+                  <TextField fx:id="tfSearch" layoutX="90.0" layoutY="50.0" prefHeight="25.0" prefWidth="517.0" promptText="Enter..." />
+                  <Text layoutX="26.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Search:" wrappingWidth="67.5390625">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Text>
+               </children>
+            </Pane>
+            <Pane layoutX="1031.0" layoutY="264.0" prefHeight="168.0" prefWidth="300.0" style="-fx-background-color: #e7e7e7;">
+               <children>
+                  <Label layoutX="79.0" layoutY="23.0" text="Unvaccinated">
+                     <font>
+                        <Font name="Arial Bold" size="22.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblUnvaccinated" alignment="CENTER" contentDisplay="CENTER" layoutY="59.0" prefHeight="50.0" prefWidth="300.0" text="x.xxx" textAlignment="CENTER">
+                     <font>
+                        <Font name="Arial" size="33.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblUnvaccinatedPercent" alignment="CENTER" contentDisplay="CENTER" layoutY="109.0" prefHeight="40.0" prefWidth="300.0" text="x.xx%" textAlignment="CENTER">
+                     <font>
+                        <Font name="Arial" size="28.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+            <HBox layoutX="701.0" layoutY="465.0" prefHeight="213.0" prefWidth="630.0" spacing="39.0">
+               <children>
+                  <Pane prefHeight="213.0" prefWidth="184.0" style="-fx-background-color: #e3e3e3;">
+                     <children>
+                        <Text layoutX="28.0" layoutY="50.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Person with Disabilities" wrappingWidth="128.310546875">
+                           <font>
+                              <Font name="Arial" size="22.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblPWD" alignment="CENTER" contentDisplay="CENTER" layoutY="98.0" prefHeight="49.0" prefWidth="182.0" text="x.xxx" textAlignment="CENTER">
+                           <font>
+                              <Font size="33.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblPWDPercent" alignment="CENTER" contentDisplay="CENTER" layoutY="154.0" prefHeight="40.0" prefWidth="182.0" text="x.xx%" textAlignment="CENTER">
+                           <font>
+                              <Font size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="213.0" prefWidth="184.0" style="-fx-background-color: #e3e3e3;">
+                     <children>
+                        <Text layoutX="28.0" layoutY="51.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Solo Parent" wrappingWidth="128.310546875">
+                           <font>
+                              <Font name="Arial" size="22.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblSolo" alignment="CENTER" contentDisplay="CENTER" layoutY="96.0" prefHeight="49.0" prefWidth="182.0" text="x.xxx" textAlignment="CENTER">
+                           <font>
+                              <Font size="33.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblSoloPercent" alignment="CENTER" contentDisplay="CENTER" layoutY="152.0" prefHeight="40.0" prefWidth="184.0" text="x.xx%" textAlignment="CENTER">
+                           <font>
+                              <Font size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="213.0" prefWidth="184.0" style="-fx-background-color: #e3e3e3;">
+                     <children>
+                        <Text layoutX="17.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Senior Citizen" wrappingWidth="149.110595703125">
+                           <font>
+                              <Font name="Arial" size="22.0" />
+                           </font>
+                        </Text>
+                        <Label fx:id="lblSenior" alignment="CENTER" contentDisplay="CENTER" layoutY="97.0" prefHeight="49.0" prefWidth="184.0" text="x.xxx" textAlignment="CENTER">
+                           <font>
+                              <Font size="33.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblSeniorPercent" alignment="CENTER" contentDisplay="CENTER" layoutY="148.0" prefHeight="40.0" prefWidth="184.0" text="x.xx%" textAlignment="CENTER">
+                           <font>
+                              <Font size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </HBox>
+            <Pane layoutX="373.0" layoutY="263.0" prefHeight="168.0" prefWidth="300.0" style="-fx-background-color: #e3e3e3;">
+               <children>
+                  <Text fill="#ff6fb5" layoutX="76.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Female" textAlignment="CENTER" wrappingWidth="148.3583984375">
+                     <font>
+                        <Font name="Arial" size="22.0" />
+                     </font>
+                  </Text>
+                  <Label fx:id="lblFemale" alignment="CENTER" contentDisplay="CENTER" layoutX="84.0" layoutY="57.0" prefHeight="50.0" prefWidth="133.0" text="x.xxx" textAlignment="CENTER" textFill="#ff6fb5">
+                     <font>
+                        <Font size="33.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblFemalePercent" alignment="CENTER" contentDisplay="CENTER" layoutX="73.0" layoutY="107.0" prefHeight="40.0" prefWidth="155.0" text="x.xx%" textAlignment="CENTER" textFill="#ff6fb5">
+                     <font>
+                        <Font size="28.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

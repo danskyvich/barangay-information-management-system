@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="943.0" prefWidth="1703.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.Medical">
+   <children>
+      <Label fx:id="lblBloodType" layoutX="683.0" layoutY="301.0" prefHeight="16.0" prefWidth="167.0" text="...">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tbleMedicalRecords" layoutX="41.0" layoutY="158.0" prefHeight="727.0" prefWidth="1619.0">
+        <columns>
+          <TableColumn fx:id="colMedicalRegDate" prefWidth="404.0" text="Medical Record Registration Date" />
+          <TableColumn fx:id="colResidentID" minWidth="0.0" prefWidth="175.0" text="Resident ID" />
+            <TableColumn fx:id="colName" minWidth="0.0" prefWidth="483.0" text="Name" />
+            <TableColumn fx:id="colBloodType" minWidth="0.0" prefWidth="123.0" text="Blood Type" />
+            <TableColumn fx:id="colVaccinated" minWidth="0.0" prefWidth="131.0" text="Vaccinated" />
+            <TableColumn fx:id="colPWD" minWidth="0.0" prefWidth="146.0" text="PWD" />
+            <TableColumn fx:id="colProvider" minWidth="0.0" prefWidth="156.0" text="Healthcare Provider" />
+        </columns>
+      </TableView>
+      <Line endX="1516.0" layoutX="142.0" layoutY="138.0" startX="-100.0" stroke="#c9c9c9" />
+      <TextField fx:id="tfSearch" layoutX="41.0" layoutY="96.0" prefHeight="25.0" prefWidth="765.0" promptText="Search record here..." />
+      <Text layoutX="42.0" layoutY="71.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Medical Records" wrappingWidth="537.13671875">
+         <font>
+            <Font name="Arial Bold" size="33.0" />
+         </font>
+      </Text>
+      <TextField fx:id="tfResidentID" layoutX="951.0" layoutY="96.0" prefHeight="25.0" prefWidth="182.0" promptText="Input Resident ID here..." />
+      <Button fx:id="btnSummary" layoutX="1165.0" layoutY="96.0" mnemonicParsing="false" onAction="#summary" prefHeight="25.0" prefWidth="136.0" text="Open Summary" />
+   </children>
+</AnchorPane>

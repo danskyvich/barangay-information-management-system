@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="207.0" prefWidth="472.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.ValidateMedical">
+   <children>
+      <Text layoutX="93.0" layoutY="268.0" strokeType="OUTSIDE" strokeWidth="0.0">
+         <font>
+            <Font name="Arial Bold" size="16.0" />
+         </font>
+      </Text>
+      <Text layoutX="146.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Input Resident ID">
+         <font>
+            <Font name="Arial Bold" size="22.0" />
+         </font>
+      </Text>
+      <Line endX="82.0" layoutX="359.0" layoutY="81.0" startX="-328.0" />
+      <TextField fx:id="tfResidentID" layoutX="69.0" layoutY="97.0" prefHeight="26.0" prefWidth="334.0" promptText="Enter..." />
+      <Button fx:id="btnCheck" layoutX="118.0" layoutY="154.0" mnemonicParsing="false" onAction="#check" prefHeight="26.0" prefWidth="236.0" text="Check" />
+   </children>
+</AnchorPane>

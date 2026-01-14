@@ -1,0 +1,126 @@
+.btnManageAccount:pressed {
+	-fx-background-color: #01395e;
+}
+
+.btnHome {
+	-fx-background-color: #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnHome:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnHome:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnHome:pressed {
+	-fx-background-color: #014b8f;
+}
+
+.btnHome:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnDetails {
+	-fx-background-color: #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnDetails:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnDetails:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnDetails:pressed {
+	-fx-background-color: #014b8f;
+}
+
+.btnAdminTools {
+	-fx-background-color: #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnAdminTools:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnAdminTools:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnAdminTools:pressed {
+	-fx-background-color: #014b8f;
+}
+
+.btnRecords {
+	-fx-background-color: #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnRecords:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnRecords:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnRecords:pressed {
+	-fx-background-color: #014b8f;
+}
+
+.btnMedical {
+	-fx-background-color: #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnMedical:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnMedical:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnMedical:pressed {
+	-fx-background-color: #014b8f;
+}
+
+.btnAddRecord {
+	-fx-background-color:  #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnAddRecord:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnAddRecord:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnAddRecord:pressed {
+	-fx-background-color: #014b8f;
+}
+
+.btnExit {
+	-fx-background-color: #0266c1;
+	-fx-text-fill: #ffffff;
+}
+
+.btnExit:focused {
+	-fx-background-color: #0059ab;
+}
+
+.btnExit:hover {
+	-fx-background-color: #0059ab;
+}
+
+.btnExit:pressed {
+	-fx-background-color: #014b8f;
+}

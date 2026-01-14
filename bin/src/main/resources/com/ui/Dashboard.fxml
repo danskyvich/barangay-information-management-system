@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1005.0" prefWidth="1920.0" style="-fx-background-color: #ececec;" stylesheets="@dashboard.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Application.DashboardController">
+   <children>
+      <BorderPane fx:id="mainPane" prefHeight="1005.0" prefWidth="1920.0">
+         <top>
+            <Pane prefHeight="62.0" prefWidth="1716.0" style="-fx-background-color: #0073de;" BorderPane.alignment="CENTER">
+               <children>
+                  <Text fill="WHITE" layoutX="24.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BARANGAY INFORMATION MANAGEMENT SYSTEM" wrappingWidth="895.13671875">
+                     <font>
+                        <Font name="Arial Bold" size="28.0" />
+                     </font>
+                  </Text>
+                  <Label fx:id="topDate" alignment="CENTER_RIGHT" layoutX="1386.0" layoutY="11.0" prefHeight="22.0" prefWidth="328.0" text="PASTE DATE HERE" textAlignment="RIGHT" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Arial Bold" size="19.0" />
+                     </font>
+                  </Label>
+                  <Line endX="-100.0" endY="46.0" layoutX="1823.0" layoutY="8.0" startX="-100.0" stroke="WHITE" strokeWidth="2.0" />
+                  <Label fx:id="timezoneLabel" alignment="CENTER_RIGHT" layoutX="1386.0" layoutY="30.0" prefHeight="21.0" prefWidth="328.0" text="place current timezone here" textAlignment="RIGHT" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblClock" alignment="CENTER" contentDisplay="CENTER" layoutX="1738.0" layoutY="6.0" prefHeight="50.0" prefWidth="168.0" text="CLOCK HERE" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="35.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+         </top>
+         <left>
+            <Pane prefHeight="600.0" prefWidth="218.0" style="-fx-background-color: #0266c1;" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="183.0" fitWidth="180.0" layoutX="20.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../images/malainenbago.png" />
+                     </image>
+                  </ImageView>
+                  <VBox layoutX="31.0" layoutY="232.0" prefHeight="500.0" prefWidth="180.0" spacing="11.0">
+                     <children>
+                        <Button id="sideMenuButton" fx:id="btnHome" alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#home" prefHeight="41.0" prefWidth="187.0" styleClass="btnHome" stylesheets="@dashboard.css" text="Home" textFill="WHITE">
+                           <graphic>
+                              <ImageView fitHeight="30.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/home.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Button id="sideMenuButton" fx:id="btnDetails" alignment="BASELINE_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#details" prefHeight="41.0" prefWidth="187.0" styleClass="btnDetails" stylesheets="@dashboard.css" text="Details" textFill="WHITE">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/details.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Button id="sideMenuButton" fx:id="btnMedical" alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#medical" prefHeight="41.0" prefWidth="187.0" styleClass="btnMedical" stylesheets="@dashboard.css" text="Medical" textFill="WHITE">
+                           <graphic>
+                              <ImageView fitHeight="31.0" fitWidth="56.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/medical.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Button id="sideMenuButton" fx:id="btnAddRecord" alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#addRecord" prefHeight="41.0" prefWidth="187.0" styleClass="btnAddRecord" stylesheets="@dashboard.css" text="Add Record" textFill="WHITE">
+                           <font>
+                              <Font name="Arial" size="12.0" />
+                           </font>
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                 <viewport>
+                                    <Rectangle2D />
+                                 </viewport>
+                                 <image>
+                                    <Image url="@../../images/population.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Button id="sideMenuButton" fx:id="btnRecords" alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#records" prefHeight="45.0" prefWidth="191.0" styleClass="btnRecords" stylesheets="@dashboard.css" text="Records" textFill="WHITE">
+                           <graphic>
+                              <ImageView fitHeight="35.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/records.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Button id="sideMenuButton" fx:id="btnExit" alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#exit" prefHeight="41.0" prefWidth="187.0" styleClass="btnExit" stylesheets="@dashboard.css" text="Exit" textFill="WHITE">
+                           <font>
+                              <Font name="Arial" size="12.0" />
+                           </font>
+                           <graphic>
+                              <ImageView fitHeight="27.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/logout.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                        <Button id="sideMenuButton" fx:id="btnAdminTools" alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#adminTools" prefHeight="41.0" prefWidth="187.0" styleClass="btnAdminTools" stylesheets="@dashboard.css" text="Admin Tools" textFill="WHITE">
+                           <font>
+                              <Font name="Arial" size="12.0" />
+                           </font>
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/editaccount.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Button>
+                     </children>
+                  </VBox>
+                  <Pane layoutX="24.0" layoutY="761.0" prefHeight="165.0" prefWidth="169.0" style="-fx-background-color: #005cb0;">
+                     <children>
+                        <Label layoutX="45.0" layoutY="22.0" text="Welcome," textFill="WHITE">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="usernameHere" alignment="CENTER" contentDisplay="CENTER" layoutX="11.0" layoutY="48.0" prefHeight="71.0" prefWidth="148.0" text="username here" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="System Bold Italic" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblRole" alignment="CENTER" contentDisplay="CENTER" layoutX="8.0" layoutY="119.0" prefHeight="21.0" prefWidth="150.0" text="Role" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </Pane>
+         </left>
+      </BorderPane>
+   </children>
+</AnchorPane>
