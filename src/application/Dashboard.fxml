@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1005.0" prefWidth="1920.0" style="-fx-background-color: #ececec;" stylesheets="@dashboard.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.DashboardController">
+   <children>
+      <BorderPane fx:id="mainPane" prefHeight="1005.0" prefWidth="1920.0">
+         <top>
+            <Pane prefHeight="62.0" prefWidth="1716.0" style="-fx-background-color: #0073de;" BorderPane.alignment="CENTER">
+               <children>
+                  <Text fill="WHITE" layoutX="24.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BARANGAY INFORMATION MANAGEMENT SYSTEM" wrappingWidth="895.13671875">
+                     <font>
+                        <Font name="Arial Bold" size="28.0" />
+                     </font>
+                  </Text>
+                  <Label fx:id="topDate" alignment="CENTER_RIGHT" layoutX="1386.0" layoutY="11.0" prefHeight="22.0" prefWidth="328.0" text="PASTE DATE HERE" textAlignment="RIGHT" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Arial Bold" size="19.0" />
+                     </font>
+                  </Label>
+                  <Line endX="-100.0" endY="46.0" layoutX="1823.0" layoutY="8.0" startX="-100.0" stroke="WHITE" strokeWidth="2.0" />
+                  <Label fx:id="timezoneLabel" alignment="CENTER_RIGHT" layoutX="1386.0" layoutY="30.0" prefHeight="21.0" prefWidth="328.0" text="place current timezone here" textAlignment="RIGHT" textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="clock" alignment="CENTER" contentDisplay="CENTER" layoutX="1738.0" layoutY="6.0" prefHeight="50.0" prefWidth="168.0" text="CLOCK HERE" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="35.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+         </top>
+         <center>
+            <Pane fx:id="homePane" prefHeight="943.0" prefWidth="1716.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Label layoutX="338.0" layoutY="639.0" prefHeight="20.0" prefWidth="163.0" text="Label 1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="338.0" layoutY="674.0" prefHeight="20.0" prefWidth="163.0" text="Label 1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="338.0" layoutY="708.0" prefHeight="20.0" prefWidth="163.0" text="Label 1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="338.0" layoutY="566.0" prefHeight="20.0" prefWidth="163.0" text="Label 1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="338.0" layoutY="602.0" prefHeight="20.0" prefWidth="163.0" text="Label 1">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="115.0" layoutY="817.0" pickOnBounds="true" preserveRatio="true" />
+                  <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="261.0" layoutY="570.0" pickOnBounds="true" preserveRatio="true" />
+                  <Label layoutX="130.0" layoutY="533.0" text="SHARE OF DISEASE PREVALENCE" textFill="#0b256b">
+                     <font>
+                        <Font name="Arial Bold" size="13.0" />
+                     </font>
+                  </Label>
+                  <PieChart layoutX="522.0" layoutY="559.0" prefHeight="180.0" prefWidth="175.0" title="Vaccination Chart" />
+                  <Label alignment="CENTER" contentDisplay="CENTER" layoutX="493.0" layoutY="533.0" prefHeight="16.0" prefWidth="258.0" text="VACCINATION" textFill="#0b256b">
+                     <font>
+                        <Font name="Arial Bold" size="13.0" />
+                     </font>
+                  </Label>
+                  <Line endX="565.0" layoutX="155.0" layoutY="107.0" startX="-100.0" stroke="#021d68" strokeWidth="2.0" />
+                  <Line endX="565.0" layoutX="155.0" layoutY="521.0" startX="-100.0" stroke="#021d68" strokeWidth="2.0" />
+                  <Label fx:id="welcomeDashboard" contentDisplay="CENTER" layoutX="903.0" layoutY="54.0" prefHeight="41.0" prefWidth="390.0" text="Good night/morning" textAlignment="CENTER" textFill="#003a97">
+                     <font>
+                        <Font name="Arial Black" size="35.0" />
+                     </font>
+                  </Label>
+                  <ImageView fx:id="dynamicIcon" fitHeight="71.0" fitWidth="71.0" layoutX="823.0" layoutY="45.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/sun.png" />
+                     </image>
+                  </ImageView>
+                  <Pane layoutX="54.0" layoutY="133.0" prefHeight="132.0" prefWidth="311.0" style="-fx-background-color: #0073de;">
+                     <children>
+                        <ImageView fitHeight="101.0" fitWidth="187.0" layoutX="33.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/resolved.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="155.0" layoutY="23.0" text="RESOLVED" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="155.0" layoutY="58.0" prefHeight="42.0" prefWidth="130.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Black" size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane layoutX="409.0" layoutY="133.0" prefHeight="132.0" prefWidth="311.0" style="-fx-background-color: #0073de;">
+                     <children>
+                        <ImageView fitHeight="101.0" fitWidth="187.0" layoutX="26.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/unresolved.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="139.0" layoutY="24.0" text="UNRESOLVED" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="155.0" layoutY="58.0" prefHeight="42.0" prefWidth="130.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Black" size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane layoutX="54.0" layoutY="299.0" prefHeight="132.0" prefWidth="667.0" style="-fx-background-color: #0073de;">
+                     <children>
+                        <ImageView fitHeight="101.0" fitWidth="187.0" layoutX="35.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/pending%20case.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="155.0" layoutY="23.0" text="PENDING" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="155.0" layoutY="58.0" prefHeight="42.0" prefWidth="130.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Black" size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Label layoutX="54.0" layoutY="54.0" prefHeight="53.0" prefWidth="598.0" text="BLOTTER REPORT SUMMARY" textFill="#050094">
+                     <font>
+                        <Font name="Arial Black" size="28.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="309.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true" />
+                  <Label layoutX="52.0" layoutY="472.0" prefHeight="42.0" prefWidth="470.0" text="MEDICAL SUMMARY" textFill="#000486">
+                     <font>
+                        <Font name="Arial Black" size="28.0" />
+                     </font>
+                  </Label>
+                  <PieChart layoutX="61.0" layoutY="559.0" prefHeight="180.0" prefWidth="175.0" title="Medical PieChart" />
+                  <Pane layoutX="308.0" layoutY="565.0" prefHeight="22.0" prefWidth="21.0" style="-fx-background-color: #111111;" />
+                  <Pane layoutX="308.0" layoutY="707.0" prefHeight="22.0" prefWidth="21.0" style="-fx-background-color: #111111;" />
+                  <Pane layoutX="308.0" layoutY="673.0" prefHeight="22.0" prefWidth="21.0" style="-fx-background-color: #111111;" />
+                  <Pane layoutX="308.0" layoutY="638.0" prefHeight="22.0" prefWidth="21.0" style="-fx-background-color: #111111;" />
+                  <Pane layoutX="308.0" layoutY="601.0" prefHeight="22.0" prefWidth="21.0" style="-fx-background-color: #111111;" />
+                  <Pane layoutX="823.0" layoutY="133.0" prefHeight="132.0" prefWidth="857.0" style="-fx-background-color: #0073de;">
+                     <children>
+                        <ImageView fitHeight="101.0" fitWidth="187.0" layoutX="-11.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/dashboardpopulation.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="155.0" layoutY="23.0" text="TOTAL POPULATION:" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="155.0" layoutY="58.0" prefHeight="42.0" prefWidth="651.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Black" size="28.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane layoutX="823.0" layoutY="299.0" prefHeight="596.0" prefWidth="857.0" style="-fx-background-color: #0073de;">
+                     <children>
+                        <Label alignment="CENTER" contentDisplay="CENTER" layoutX="237.0" prefHeight="31.0" prefWidth="366.0" text="Demographic Summary" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Black" size="22.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="51.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="82.0" layoutY="51.0" text="Senior Citizens &gt;60" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="74.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="109.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="82.0" layoutY="109.0" text="Person with Disabilities" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="132.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="168.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Line endX="701.0" layoutX="126.0" layoutY="39.0" startX="-100.0" stroke="WHITE" strokeWidth="2.0" />
+                        <Label layoutX="82.0" layoutY="168.0" text="Minors &lt;18" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="191.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="229.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="82.0" layoutY="229.0" text="Employed" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="252.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="288.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="82.0" layoutY="288.0" text="Unemployed" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="311.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="351.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="82.0" layoutY="351.0" text="Voters" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="374.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="51.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="49.0" text="Primary Students" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="72.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="109.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="107.0" text="Elementary Students" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="130.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="168.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="166.0" text="HS and SHS Students" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="189.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="229.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="227.0" text="Undergraduate Students" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="250.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="288.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="286.0" text="Post-graduate/Masteral Students" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="309.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="351.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="349.0" text="Trade School Students" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="372.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="292.0" layoutY="413.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="349.0" layoutY="411.0" text="Hasn't attended formal education" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="349.0" layoutY="434.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="413.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="82.0" layoutY="414.0" text="Vaccinated" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="82.0" layoutY="437.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="25.0" layoutY="477.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="81.0" layoutY="478.0" text="Unvaccinated" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="81.0" layoutY="501.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="596.0" layoutY="51.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="653.0" layoutY="50.0" text="Households" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="653.0" layoutY="73.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="53.0" fitWidth="57.0" layoutX="596.0" layoutY="108.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="653.0" layoutY="108.0" text="Families" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="653.0" layoutY="131.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="Arial Bold" size="18.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </Pane>
+         </center>
+         <left>
+            <Pane prefHeight="600.0" prefWidth="218.0" style="-fx-background-color: #0266c1;" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="183.0" fitWidth="180.0" layoutX="12.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/malainenbago.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnHome" layoutX="8.0" layoutY="289.0" mnemonicParsing="false" onAction="#home" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Home" textFill="WHITE">
+                     <graphic>
+                        <ImageView fitHeight="30.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/home.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnDemographics" layoutX="8.0" layoutY="404.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Demographics" textFill="WHITE">
+                     <graphic>
+                        <ImageView fitHeight="31.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/population.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnRecords" layoutX="9.0" layoutY="519.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Records" textFill="WHITE">
+                     <graphic>
+                        <ImageView fitHeight="40.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/records.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnMap" layoutX="8.0" layoutY="633.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Map" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="12.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="31.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/map.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnExit" layoutX="9.0" layoutY="746.0" mnemonicParsing="false" onAction="#exit" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Exit" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="12.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="25.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/logout.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Label alignment="CENTER" layoutX="22.0" layoutY="203.0" prefHeight="17.0" prefWidth="155.0" text="Barangay Malainen Bago" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" layoutX="22.0" layoutY="220.0" prefHeight="17.0" prefWidth="155.0" text="Municipality of Naic" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="CENTER" layoutX="22.0" layoutY="237.0" prefHeight="17.0" prefWidth="155.0" text="Cavite, Philippines" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="12.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnAddResident" layoutX="8.0" layoutY="690.0" mnemonicParsing="false" onAction="#addResident" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Add Resident" textFill="WHITE">
+                     <font>
+                        <Font name="Arial" size="12.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="32.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+                           <viewport>
+                              <Rectangle2D />
+                           </viewport>
+                           <image>
+                              <Image url="@../images/addresident.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnDetails" layoutX="8.0" layoutY="347.0" mnemonicParsing="false" onAction="#details" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Details" textFill="WHITE">
+                     <graphic>
+                        <ImageView fitHeight="36.0" fitWidth="43.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/details.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnMedical" layoutX="8.0" layoutY="576.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Medical" textFill="WHITE">
+                     <graphic>
+                        <ImageView fitHeight="40.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/medical.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnBlotter" layoutX="8.0" layoutY="462.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" stylesheets="@dashboard.css" text="Blotter" textFill="WHITE">
+                     <graphic>
+                        <ImageView fitHeight="31.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/blotter.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Label layoutX="58.0" layoutY="833.0" text="Welcome," textFill="WHITE">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="usernameHere" alignment="CENTER" contentDisplay="CENTER" layoutX="23.0" layoutY="868.0" prefHeight="36.0" prefWidth="148.0" text="username here" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold Italic" size="25.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+         </left>
+      </BorderPane>
+   </children>
+</AnchorPane>

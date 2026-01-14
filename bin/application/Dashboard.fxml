@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="dashboardMain" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1005.0" prefWidth="1920.0" style="-fx-background-color: #ececec;" stylesheets="@dashboard.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.DashboardController">
+   <children>
+      <Pane prefHeight="1005.0" prefWidth="206.0" style="-fx-background-color: #0266c1;">
+         <children>
+            <ImageView fitHeight="183.0" fitWidth="180.0" layoutX="12.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/malainenbago.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="btnHome" layoutX="8.0" layoutY="289.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Home" textFill="WHITE" />
+            <Button fx:id="btnCensus" layoutX="8.0" layoutY="345.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Census" textFill="WHITE" />
+            <Button fx:id="btnMedical" layoutX="8.0" layoutY="401.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Medical" textFill="WHITE" />
+            <Button layoutX="8.0" layoutY="455.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Button" textFill="WHITE" />
+            <Button fx:id="btnMap" layoutX="8.0" layoutY="509.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Map" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnLogOut" layoutX="8.0" layoutY="616.0" mnemonicParsing="false" onAction="#logOut" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Log Out" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="12.0" />
+               </font>
+            </Button>
+            <Label alignment="CENTER" layoutX="22.0" layoutY="203.0" prefHeight="17.0" prefWidth="155.0" text="Barangay Malainen Bago" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="12.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="22.0" layoutY="220.0" prefHeight="17.0" prefWidth="155.0" text="Municipality of Naic" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="12.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="22.0" layoutY="237.0" prefHeight="17.0" prefWidth="155.0" text="Cavite, Philippines" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="12.0" />
+               </font>
+            </Label>
+            <Button layoutX="8.0" layoutY="563.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="187.0" style="-fx-background-color: #0088de;" text="Edit Registry" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+      <Pane layoutX="205.0" prefHeight="62.0" prefWidth="1716.0" style="-fx-background-color: #0073de;">
+         <children>
+            <Text fill="WHITE" layoutX="24.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BARANGAY INFORMATION MANAGEMENT SYSTEM" wrappingWidth="895.13671875">
+               <font>
+                  <Font name="Arial Bold" size="28.0" />
+               </font>
+            </Text>
+            <Label fx:id="topDate" alignment="CENTER_RIGHT" layoutX="1207.0" layoutY="10.0" prefHeight="22.0" prefWidth="328.0" text="PASTE DATE HERE" textAlignment="RIGHT" textFill="WHITE" wrapText="true">
+               <font>
+                  <Font name="Arial Bold" size="19.0" />
+               </font>
+            </Label>
+            <Line endX="-100.0" endY="46.0" layoutX="1643.0" layoutY="9.0" startX="-100.0" stroke="WHITE" strokeWidth="2.0" />
+            <Label fx:id="timezoneLabel" alignment="CENTER_RIGHT" layoutX="1207.0" layoutY="30.0" prefHeight="21.0" prefWidth="328.0" text="place current timezone here" textAlignment="RIGHT" textFill="WHITE" wrapText="true">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="clock" alignment="CENTER_RIGHT" layoutX="1555.0" layoutY="11.0" prefHeight="41.0" prefWidth="141.0" text="CLOCK HERE" textFill="WHITE">
+               <font>
+                  <Font name="Arial Bold" size="21.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <Pane layoutX="208.0" layoutY="384.0" prefHeight="48.0" prefWidth="1710.0" style="-fx-background-color: #ffffff;">
+         <children>
+            <TextField layoutX="40.0" layoutY="14.0" prefHeight="25.0" prefWidth="407.0" promptText="Search..." />
+            <ImageView fitHeight="25.0" fitWidth="28.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../Downloads/IMG20231020144340_00.jpg" />
+               </image>
+            </ImageView>
+         </children></Pane>
+      <TableView layoutX="209.0" layoutY="433.0" prefHeight="573.0" prefWidth="1710.0">
+        <columns>
+          <TableColumn prefWidth="75.0" text="C1" />
+          <TableColumn prefWidth="75.0" text="C2" />
+        </columns>
+      </TableView>
+      <Pane layoutX="206.0" layoutY="62.0" prefHeight="323.0" prefWidth="1716.0" style="-fx-background-color: #ececec;" />
+   </children>
+</AnchorPane>
